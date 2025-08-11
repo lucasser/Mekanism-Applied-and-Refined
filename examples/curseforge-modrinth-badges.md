@@ -1,0 +1,1 @@
+[![Downloads on CurseForge](https://img.shields.io/curseforge/dt/243076?logo=curseforge)](https://www.curseforge.com/minecraft/mc-mods/refined-storage) [![Downloads on Modrinth](https://img.shields.io/modrinth/dt/refined-storage?logo=modrinth)](https://modrinth.com/mod/refined-storage)
